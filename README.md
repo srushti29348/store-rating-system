@@ -86,3 +86,21 @@ A role-based full-stack web application that allows users to rate stores from 1 
 ---
 
 ## 📂 Project Structure
+store-rating-system/
+
+├── backend/
+│   ├── controllers/
+│   ├── models/
+│   ├── routes/
+│   ├── server.js
+│   └── package.json
+│
+├── frontend/
+│   ├── src/
+│   │   ├── pages/
+│   │   ├── components/
+│   │   ├── App.js
+│   │   └── index.js
+│   └── package.json
+│
+└── README.md
